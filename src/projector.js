@@ -47,9 +47,7 @@ const POST_NORMALIZERS = {
   }
 };
 
-// ─────────────────────────────────────────────
-// Type coercion
-// ─────────────────────────────────────────────
+
 
 function coerceType(value, type) {
   if (value === null || value === undefined) return null;
@@ -177,11 +175,7 @@ function project(canonicalProfile, config = null) {
   return output;
 }
 
-/**
- * Load and validate a config file
- * @param {string} configPath - path to config JSON
- * @returns {Object|null} parsed config or null
- */
+
 function loadConfig(configPath) {
   if (!configPath) return null;
 
