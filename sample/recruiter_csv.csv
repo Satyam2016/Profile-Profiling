@@ -1,0 +1,5 @@
+name,email,Phone Number,current company,Title,Location,LinkedIn URL,GitHub URL,Years Experience,Skills
+Satyam Pandey,satyam.pandey@gmail.com,(555) 867-5309,Hewlett Packard Enterprise,Backend Engineer,Hyderabad India,https://linkedin.com/in/satyampandey,https://github.com/satyam-pandey,2,Java; Spring Boot; Node.js; PostgreSQL; Redis
+priya sharma,priya.sharma@outlook.com,9876543210,Infosys,Senior Software Engineer,"Bangalore, India",https://linkedin.com/in/priyasharma,,4,"Python, Django, AWS, Docker"
+ALEX JOHNSON,alex.j@company.com,+14155552671,Google,Staff Engineer,"San Francisco, CA, US",,,8,Go; Kubernetes; GCP; Terraform
+maria.garcia@email.com,maria.garcia@email.com,,(none),Data Scientist,,,,3,Python; TensorFlow; SQL; pandas

@@ -1,0 +1,52 @@
+SATYAM PANDEY
+Backend Engineer | Distributed Systems Enthusiast
+satyam.pandey@gmail.com | +91 9876543210
+Hyderabad, India
+GitHub: https://github.com/satyam-pandey | LinkedIn: https://linkedin.com/in/satyampandey
+
+SUMMARY
+Backend engineer with 2+ years of experience building scalable distributed systems and REST APIs. 
+Strong foundations in Java, Spring Boot, and Node.js. Passionate about system design and open source.
+
+SKILLS
+Languages:      Java, JavaScript, Python, C++, SQL
+Frameworks:     Spring Boot, Express.js, Node.js, Hibernate
+Databases:      PostgreSQL, MySQL, Redis, MongoDB
+Tools:          Docker, Git, ZooKeeper, Maven, Postman
+Cloud:          AWS, GCP (basics)
+
+EXPERIENCE
+
+Software Engineer Intern at Hewlett Packard Enterprise (HPE Ezmeral)
+January 2026 – Present
+- Managing MapR cluster nodes and debugging distributed system failures
+- Working with ZooKeeper and CLDB services for cluster coordination
+- Contributed to internal tooling for node health monitoring
+
+AI Developer Intern at Briqlabs
+June 2025 – November 2025
+- Built RAG pipelines using LangChain and vector databases
+- Integrated GPT-4 APIs into the product's chat assistant feature
+- Reduced retrieval latency by 35% through embedding optimization
+
+Research Intern at SRM University
+January 2025 – May 2025
+- Published research on hybrid retrieval systems for academic databases
+- Implemented BM25 + dense retrieval pipeline in Python
+
+EDUCATION
+
+SRM University, Andhra Pradesh
+B.Tech in Computer Science
+Graduation: 2026 | CGPA: 8.73
+
+PROJECTS
+
+CineBooker — ACID-Compliant Movie Ticket Booking System
+Stack: Java, Spring Boot, PostgreSQL, Redis
+- Implemented distributed locking with Redis to prevent double-booking
+- Achieved 99.9% consistency using optimistic locking with JPA
+
+Knowra — Hybrid Retrieval Pipeline
+Stack: Python, FAISS, BM25, FastAPI
+- Combined BM25 and dense embeddings for 40% better recall than pure vector search

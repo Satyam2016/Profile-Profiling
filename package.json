@@ -1,0 +1,15 @@
+{
+  "name": "profile-profiling",
+  "version": "1.0.0",
+  "description": "Multi-Source Candidate Data Transformer",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^7.0.0",
+    "dot-env": "^0.0.1"
+  }
+}
